@@ -22,6 +22,7 @@ body:
         - verify
         - scope
         - simplify
+        - clean-your-room
     validations:
       required: true
   - type: input
