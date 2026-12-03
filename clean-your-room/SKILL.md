@@ -27,8 +27,8 @@ Which instructions, rules, and installed skills in this workspace and user confi
 ## Minimum evidence
 
 - **Pass 1 (Instructions & rules):** project and user instruction files (`CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.claude/rules/`, `.cursor/rules/`, global `~/.claude/CLAUDE.md`, `~/.agents/`, `~/.gemini/GEMINI.md`).
-- **Pass 2 (Installed skills):** project-level and user-level skill directories (`.claude/skills/`, `~/.claude/skills/`, `.agents/skills/`, `~/.agents/skills/`, `.cursor/skills/`, `~/.gemini/skills/`, `~/.omp/agent/skills/`) — names, symlinks, descriptions, sizes, and diffs before calling same-named files unintended shadowing.
-- **Pass 3 (Local session logs, read-only):** recent substantial human sessions if readable (e.g., `~/.claude/projects/`, `~/.omp/agent/sessions/`, `~/.codex/sessions/`, `~/.gemini/`) — skip tiny subagent logs and sample real multi-turn sessions for operator pushbacks, false refusals, retry/polling loops, and zero-use skills. If logs are absent or unreadable, state `logs: unavailable` explicitly.
+- **Pass 2 (Installed skills):** project-level and user-level skill directories (`.claude/skills/`, `~/.claude/skills/`, `.agents/skills/`, `~/.agents/skills/`, `.cursor/skills/`, `~/.gemini/skills/`, and any other harness skill dir) — names, symlinks, descriptions, sizes, and diffs before calling same-named files unintended shadowing.
+- **Pass 3 (Local session logs, read-only):** recent substantial human sessions if readable (e.g., `~/.claude/projects/`, `~/.codex/sessions/`, `~/.gemini/`, or your harness's local session logs) — skip tiny subagent logs and sample real multi-turn sessions for operator pushbacks, false refusals, retry/polling loops, and zero-use skills. If logs are absent or unreadable, state `logs: unavailable` explicitly.
 
 ## Decision contract
 
