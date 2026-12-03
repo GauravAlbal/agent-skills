@@ -3,7 +3,7 @@ name: simplify
 description: Use this skill when a coding-agent task is about to add a layer, abstraction, service, state machine, cache, or requirement whose necessity is unclear. Triage the design by naming the renter/failure, testing whether deletion preserves the job and invariants, preferring a boring established pattern, and requiring surviving complexity to pay explicit rent. Stop if the question becomes a real architecture exam, including when independent same-shape implementation deviations or workarounds keep appearing.
 metadata:
   author: Gaurav Albal
-  version: "0.3"
+  version: "1.0.0"
 ---
 
 # Design Triage

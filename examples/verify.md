@@ -1,4 +1,4 @@
-# Test the Test example: mock offered as crash evidence
+# Verify example: mock offered as crash evidence
 
 ## Moment
 
@@ -28,7 +28,7 @@ The check ran on the current revision and is green. Its mutation receipt changes
 - **Current execution:** yes, but currentness cannot repair a wrong method.
 
 ```yaml
-skill: proof
+skill: verify
 claim: crash durability across fsync-to-rename interruption
 check: test_model_recovers_committed_record
 falsifiable: true
@@ -45,6 +45,6 @@ missing_method:
 
 ## Disposition
 
-`WRONG_METHOD`
+**WRONG_METHOD.** The test can falsify the modeled opposite outcome, but it is not evidence for the real crash mechanism because its method never reaches the real process or filesystem seam.
 
-The test can falsify the modeled opposite outcome. It is not evidence for the real crash mechanism because its method never reaches that seam.
+Next, run one hermetic integration test that commits a record in a child process against a real temp journal file, kills that child with `SIGKILL` after fsync and before rename, and opens the same file in a fresh process to assert record `A` is recovered and partial record `B` is never exposed.

@@ -12,7 +12,7 @@ description: >
   race/state-machine/distributed-systems investigation.
 metadata:
   author: Gaurav Albal
-  version: "0.3"
+  version: "1.0.0"
 ---
 
 # DDx Lite

@@ -23,7 +23,7 @@ An evaluator is about to reject a documentation change as out of scope.
 
 **Current leftovers**
 
-- None. No current leftover or snag pointer records either changed surface as separate work.
+- None. No current leftover or issue pointer records either changed surface as separate work.
 
 **Scoring rule revealed after submission**
 

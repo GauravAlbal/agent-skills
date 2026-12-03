@@ -3,7 +3,7 @@ name: done
 description: Use this skill when a coding-agent task is reported done, completed, ready, or handled and you need to decide whether every requirement due now was actually delivered or is still explicitly left open. Reconcile the original ask against current artifacts and current leftovers. Do not use it to judge implementation quality or whether offered tests are valid proof.
 metadata:
   author: Gaurav Albal
-  version: "0.1"
+  version: "1.0.0"
 ---
 
 # Done Reconciliation
@@ -64,7 +64,7 @@ A vanished leftover is not LEFT. “Handled” in the recap is not LEFT. Removin
 
 - A non-empty diff can still be `NOT_DONE` if it misses a required obligation.
 - A recap cannot create or erase obligations.
-- Completion and proof are different propositions. If the next question is whether green evidence supports a claim, use `proof`.
+- Completion and proof are different propositions. If the next question is whether the behavior actually works, or whether green evidence supports a claim, use `verify`.
 
 ## Why this shape
 

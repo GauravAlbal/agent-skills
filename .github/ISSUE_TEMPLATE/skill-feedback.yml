@@ -19,7 +19,7 @@ body:
         - Fix My Requirements
         - done
         - ddx
-        - proof
+        - verify
         - scope
         - simplify
     validations:
