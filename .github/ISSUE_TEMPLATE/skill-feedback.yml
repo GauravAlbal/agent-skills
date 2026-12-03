@@ -23,6 +23,7 @@ body:
         - scope
         - simplify
         - clean-your-room
+        - code-review
     validations:
       required: true
   - type: input

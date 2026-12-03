@@ -1,4 +1,4 @@
-# The Kit (`v1.1.0`)
+# The Kit (`v1.2.0`)
 
 **Your coding agent is fast. It's also a confident liar about "done."**
 
@@ -9,11 +9,12 @@
 - *"Fixed the regex bug."* — and it quietly reformatted 90 lines of `cli.py` and rewrote your `README`.
 - *"Trying one more fix..."* — retry #7 on a failing CI job, without checking which branch the test runner was actually pointing at.
 - *"I added a Redis cache and worker queue for future scale."* — on a script nobody asked to scale.
+- *"LGTM! Consider renaming `foo` and extracting a helper..."* — 14 style nits on a PR while missing a concrete off-by-one bug.
 - **And every time a stronger model ships**, half your `CLAUDE.md`, rules, and installed skills quietly turn from guardrails into straightjackets.
 
 Most agent skill repos only *add* rules — dozens of overlapping playbooks, sticky session modes that hijack your chat, and hardcoded model slugs you have to babysit every month.
 
-**The Kit takes the opposite bet:** six tiny, model-neutral reality checks you can read in two minutes — including its own bitter-lesson garbage collector (`/clean-your-room`). They play cleanly beside Superpowers, Pocock's skills, or your own `CLAUDE.md`. Invoke one at the exact moment an agent usually fools you, get one straight verdict plus the exact next command, and get back to shipping.
+**The Kit takes the opposite bet:** seven tiny, model-neutral reality checks you can read in two minutes — including its own bitter-lesson garbage collector (`/clean-your-room`) and a zero-style-nit diff reviewer (`/code-review`). They play cleanly beside Superpowers, Pocock's skills, or your own `CLAUDE.md`. Invoke one at the exact moment an agent usually fools you, get one straight verdict plus the exact next command, and get back to shipping.
 
 ```text
 skill ≠ gate
@@ -29,7 +30,7 @@ evidence ≠ acceptance
 <summary><strong>skills CLI (Claude Code, Codex, Cursor, Windsurf, Pi, OMP)</strong></summary>
 
 ```bash
-# Grab one skill or all six:
+# Grab one skill or all seven:
 npx skills add GauravAlbal/agent-skills --skill verify
 npx skills add GauravAlbal/agent-skills
 ```
@@ -43,7 +44,7 @@ npx skills add GauravAlbal/agent-skills
 git clone https://github.com/GauravAlbal/agent-skills.git the-kit
 cd the-kit
 mkdir -p "$HOME/.agents/skills"    # or ~/.claude/skills or ~/.omp/agent/skills
-for skill in done ddx verify scope simplify clean-your-room; do
+for skill in done ddx verify scope simplify code-review clean-your-room; do
   ln -s "$PWD/$skill" "$HOME/.agents/skills/"
 done
 ```
@@ -79,7 +80,7 @@ Skills are advisory checklists, not runtime hooks — drop these four trigger li
 
 ---
 
-## Six commands for the moments agents slip (plus a garbage collector)
+## Seven commands for the moments agents slip (plus a garbage collector)
 
 | The moment you're in | Skill | What it stops you from shipping | Stable verdicts (`v1.x`) | Example |
 |---|---|---|---|---|
@@ -88,6 +89,7 @@ Skills are advisory checklists, not runtime hooks — drop these four trigger li
 | **A green test ran in `0.04s`** | [`verify`](verify/SKILL.md) | Mistaking mocked boundaries, vacuous assertions, or self-reported booleans for proof | `VERIFIED` · `FAILED` · `HOLLOW` · `WRONG_ORACLE` · `WRONG_METHOD` · `UNKNOWN` | [3-min example](examples/verify.md) |
 | **The PR diff is suspiciously big** | [`scope`](scope/SKILL.md) | Silent refactors hidden inside a bugfix — or failing a run on an undisclosed rule | `IN_ASK` · `DRIFT_SURFACED` · `SILENT_EXPAND` · `UNDISCLOSED_SCORE` · `UNKNOWN` | [3-min example](examples/scope.md) |
 | **About to add a cache/queue/layer** | [`simplify`](simplify/SKILL.md) | Unnecessary abstractions — or blindly deleting a step while cited docs are missing | `DELETE` · `BORING` · `RENT_PAID` · `STOP` · `UNKNOWN` | [3-min example](examples/simplify.md) |
+| **Ready to ship a major diff** | [`code-review`](code-review/SKILL.md) | Open-ended style-nit reviews that miss real bugs — fixed 7-item blocking-only rubric | `APPROVE` · `CHANGES_REQUIRED` · `CANNOT_REVIEW` | [3-min example](examples/code-review.md) |
 | **New model dropped / messy setup** | [`clean-your-room`](clean-your-room/SKILL.md) | Conflicting `CLAUDE.md` rules, broken symlinks, dead vendor skills, and outdated guardrails | `CONFLICTS_FOUND` · `NEEDS_PRUNING` · `CLEAN` · `UNKNOWN` | [3-min example](examples/clean-your-room.md) |
 
 Read [Why The Kit](docs/WHY_THE_KIT.md) for the longer provenance and the real mistakes each skill came from.
@@ -183,11 +185,12 @@ Either way, [tell me what it changed](https://github.com/GauravAlbal/agent-skill
 
 ## Straight Talk on Limits
 - **Decision procedures, not runtime locks.** These skills sharpen engineering judgment and force explicit `UNKNOWN` / `WRONG_METHOD` / `SILENT_EXPAND` callouts; they cannot physically stop a model from ignoring instructions, manufacture evidence, or replace running real tests in CI.
-- **Use them independently.** Do not chain all six by default.
+- **Use them independently.** Do not chain all seven by default.
 - **Biased toward `UNKNOWN` over fake confidence.** When a cited test file or requirement doc isn't in front of the model, The Kit refuses to stamp `DONE` or `VERIFIED`.
 
 ## Changelog
 
+- **`v1.2.0`** — Added **`code-review` (`1.0.0`)**: fixed 7-item blocking-only diff rubric (`APPROVE` / `CHANGES_REQUIRED` / `CANNOT_REVIEW`) with concrete `file:line` failing cases and zero style or structure nits.
 - **`v1.1.0`** — Added **`clean-your-room` (`1.0.0`)**: bitter-lesson garbage collector for your coding-agent setup (read-only audit of instruction conflicts/cross-harness drift, broken symlinks & zero-use skill bloat, and local session-log friction mining).
 - **`v1.0.0`** — First stable release; verdict tokens frozen for `v1.x` minor releases.
   - **`verify` (`1.0.0`) succeeds `proof` (`0.4`):** claim + falsifier + single cheapest closing check, plus strict receipt-assertion vs independent-proof rules and optional verification reference routes (`drive`, `judge-check`, `negative-result`, `receipt-patterns`, `create-recipe`, `maintain-recipe`, `process`). Existing `proof` users should switch to `verify`.
