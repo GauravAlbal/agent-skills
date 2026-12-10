@@ -1,6 +1,6 @@
 ---
 name: simplify
-description: Use this skill when a coding-agent task is about to add a layer, abstraction, service, state machine, cache, or requirement whose necessity is unclear. Triage the design by naming the renter/failure, testing whether deletion preserves the job and invariants, preferring a boring established pattern, and requiring surviving complexity to pay explicit rent. Stop if the question becomes a real architecture exam, including when independent same-shape implementation deviations or workarounds keep appearing.
+description: Triages proposed layers, abstractions, services, state machines, caches, or requirements by naming the renter/failure, testing whether deletion preserves the job and invariants, and preferring a boring established pattern unless surviving complexity pays explicit rent. Use when a task is about to add complexity whose necessity is unclear; stop if it becomes a real architecture exam, including repeated same-shape implementation workarounds.
 metadata:
   author: Gaurav Albal
   version: "1.0.0"

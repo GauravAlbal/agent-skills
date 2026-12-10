@@ -1,15 +1,13 @@
 ---
 name: ddx
 description: >
-  Use this skill when something failed or stalled and the next move is another
-  attempt, rerun, patch, or guessed root cause. Exact currently authorized
-  corrections with an established cause stay with their implementer and existing
-  verification. Classify the remaining red before retrying: separate
-  instrument/environment, shared architecture, localized implementation, and
-  genuinely new evidence using one cheap precommitted discriminator. If the fork
-  is empirically decidable, spend that observation; do not escalate it to the
-  human. Use for day-to-day debugging triage, not for a full
-  race/state-machine/distributed-systems investigation.
+  Triages failures and stalls by classifying instrument/environment, shared
+  architecture, localized implementation, and new-evidence causes with one cheap
+  precommitted discriminator before retrying, patching, or guessing root causes.
+  Use when something failed or stalled and the next move would otherwise be
+  another rerun, patch, or escalation; keep exact currently authorized
+  corrections with an established cause on their implementer, and do not use
+  for a full race/state-machine/distributed-systems investigation.
 metadata:
   author: Gaurav Albal
   version: "1.0.0"

@@ -1,12 +1,12 @@
 ---
 name: clean-your-room
 description: >
-  Use this skill when a new frontier model drops, an agent keeps repeating
-  annoying habits or false refusals, or your CLAUDE.md, AGENTS.md, rules, and
-  installed skills have accumulated cruft. Audits instruction conflicts, stale
-  references, outdated model guardrails, skill overlap/shadowing, and local
-  session-log friction (read-only by default) and returns a ranked Room Report
-  with exact DELETE, MERGE, RELAX, or FIX actions.
+  Audits instruction conflicts, stale references, outdated model guardrails,
+  skill overlap or shadowing, and local session-log friction read-only, and
+  returns a ranked Room Report with exact DELETE, MERGE, RELAX, or FIX actions.
+  Use when a new frontier model drops, an agent keeps repeating annoying habits
+  or false refusals, or CLAUDE.md, AGENTS.md, rules, and installed skills
+  have accumulated cruft.
 metadata:
   author: Gaurav Albal
   version: "1.0.0"

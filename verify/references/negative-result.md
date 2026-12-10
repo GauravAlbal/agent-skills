@@ -5,6 +5,14 @@ Route for two moments in the life of a hypothesis:
 - **Design:** you are about to build or run a test that could close an approach, design, hypothesis, or research lane.
 - **Evaluate:** a run missed and you are about to write that the approach does not work, is "falsified", "NO-GO", "killed", "ruled out", or a "dead end". Also when you find such a verdict and are about to skip work or close a work item because of it.
 
+## Contents
+
+- [Proposition](#proposition)
+- [Minimum evidence](#minimum-evidence)
+- [Decision contract](#decision-contract)
+- [Procedure: Design & Evaluate](#procedure)
+- [Gotchas](#gotchas)
+
 ## Proposition
 
 Did the run test the idea, or one build of it, and do we know how it failed? A failed run shows that this build, on this input and budget, missed its target. It shows the idea fails only when the test was designed to decide the question, the build was a faithful instance of the idea's strongest stated form, the criterion was fixed before the run, and the miss is traced to the mechanism. When it is not, the useful output is not a verdict but an account of how the build failed, and what that changes about the hypothesis.

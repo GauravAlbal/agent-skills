@@ -1,12 +1,11 @@
 ---
 name: code-review
 description: >
-  Use to review a diff before it ships: check it against a fixed seven-item
-  rubric (acceptance criteria, correctness, callers, tests, safety, leftovers,
-  repo rules) and return APPROVE or CHANGES_REQUIRED with only blocking
-  findings, each with file:line and a concrete failing case. One pass; no
-  style, structure-preference, naming or hypothetical findings. Not for plan
-  review or repo-wide audits.
+  Reviews a diff before shipping against a fixed seven-item rubric (acceptance
+  criteria, correctness, callers, tests, safety, leftovers, repo rules) and
+  returns APPROVE or CHANGES_REQUIRED with blocking file:line findings and
+  concrete failing cases. One pass with no style, naming, or hypothetical
+  nits; not for plan review or repo-wide audits.
 metadata:
   author: Gaurav Albal
   version: "1.0.0"

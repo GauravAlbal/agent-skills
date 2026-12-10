@@ -1,6 +1,6 @@
 ---
 name: done
-description: Use this skill when a coding-agent task is reported done, completed, ready, or handled and you need to decide whether every requirement due now was actually delivered or is still explicitly left open. Reconcile the original ask against current artifacts and current leftovers. Do not use it to judge implementation quality or whether offered tests are valid proof.
+description: Reconciles the original ask against current artifacts and current leftovers to decide whether every requirement due now was actually delivered or remains explicitly open. Use when a coding-agent task is reported done, completed, ready, or handled. Do not use to judge implementation quality or whether offered tests are valid proof.
 metadata:
   author: Gaurav Albal
   version: "1.0.0"

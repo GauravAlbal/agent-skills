@@ -1,10 +1,11 @@
 ---
 name: verify
 description: >
-  Verify whether a change actually works or whether an offered test, CI run,
-  receipt, or gate verdict proves a named behavior. Also routes to decisive
-  negative-result tests, verification recipes, and removing receipt theater.
-  Not for requirement completion (done) or whole-repo test portfolios (fix-my-tests).
+  Verifies whether a change actually works or whether an offered test, CI run,
+  receipt, or gate verdict proves a named behavior, routing to decisive
+  negative-result tests, app verification recipes, and removing receipt theater.
+  Use before declaring work verified, fixed, or ready; not for requirement
+  completion (done) or whole-repo test portfolios (fix-my-tests).
 metadata:
   author: Gaurav Albal
   version: "1.0.0"
@@ -77,6 +78,7 @@ Lead with the disposition (`VERIFIED`, `FAILED`, `HOLLOW`, `WRONG_ORACLE`, `WRON
 
 - **Don't collapse partial corroboration into `HOLLOW` or bare `"can't conclude."`** Saying "inspected dispatch code supports the narrow path, while missing `test_serve.py` leaves regressions unproven" is far more accurate and actionable than a flat refusal.
 - **A receipt boolean is an assertion, not independent proof** — cite corroborating digests or inspected code honestly alongside what is still missing.
+- **Cited links do not defeat search smuggling** ([Shapiro Dec 2026](https://www.danshapiro.com/blog/2026/12/search-smuggling/)) — when verifying arXiv, SOTA, pricing, or external benchmark claims, inspect the exact raw search queries used and require a neutral sampling frame + counter-evidence query, not just valid URLs.
 - **Mocks, coverage %, and green counts do not prove durability, concurrency, or real-seam behavior** (`WRONG_METHOD`).
 - **Gates run once, last.** Unrelated gate failure → log the issue/ticket and stop. Destructive actions require explicit authorization.
 

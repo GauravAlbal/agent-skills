@@ -1,6 +1,6 @@
 ---
 name: scope
-description: Use this skill when an agent changed an extra surface, someone says work is out of scope, or an eval/reviewer is about to score scope. Distinguish in-ask work, honestly surfaced drift, silent expansion, undisclosed scoring, and unknown by comparing the named ask, disclosed boundary, current diff, and current leftover pointers — and deliver the exact next action (what stays in-ask, boundary limits, leftover pointer or revert/split move, or exact missing evidence to resolve scope). Do not use it to decide whether required work is complete.
+description: Distinguishes in-ask work, honestly surfaced drift, silent expansion, undisclosed scoring, and unknown by comparing the named ask, disclosed boundary, current diff, and current leftover pointers, delivering concrete boundary limits or revert/split next actions. Use when an agent changed an extra surface, someone says work is out of scope, or a reviewer is about to score scope. Do not use to decide whether required work is complete.
 metadata:
   author: Gaurav Albal
   version: "1.0.0"
