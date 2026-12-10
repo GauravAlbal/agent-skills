@@ -1,4 +1,4 @@
-# The Kit (`v1.2.0`)
+# The Kit (`v1.2.1`)
 
 **Your coding agent is fast. It's also a confident liar about "done."**
 
@@ -190,6 +190,7 @@ Either way, [tell me what it changed](https://github.com/GauravAlbal/agent-skill
 
 ## Changelog
 
+- **`v1.2.1`** — Agent Skills specification & compliance pass: normalized skill descriptions to third-person trigger phrasing, added table of contents to `verify/references/negative-result.md`, and synced anti-search-smuggling guard into `verify`.
 - **`v1.2.0`** — Added **`code-review` (`1.0.0`)**: fixed 7-item blocking-only diff rubric (`APPROVE` / `CHANGES_REQUIRED` / `CANNOT_REVIEW`) with concrete `file:line` failing cases and zero style or structure nits.
 - **`v1.1.0`** — Added **`clean-your-room` (`1.0.0`)**: bitter-lesson garbage collector for your coding-agent setup (read-only audit of instruction conflicts/cross-harness drift, broken symlinks & zero-use skill bloat, and local session-log friction mining).
 - **`v1.0.0`** — First stable release; verdict tokens frozen for `v1.x` minor releases.
