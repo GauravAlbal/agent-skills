@@ -1,4 +1,4 @@
-# The Kit (`v1.2.1`)
+# The Kit (`v1.2.2`)
 
 **Your coding agent is fast. It's also a confident liar about "done."**
 
@@ -90,7 +90,7 @@ Skills are advisory checklists, not runtime hooks — drop these four trigger li
 | **The PR diff is suspiciously big** | [`scope`](scope/SKILL.md) | Silent refactors hidden inside a bugfix — or failing a run on an undisclosed rule | `IN_ASK` · `DRIFT_SURFACED` · `SILENT_EXPAND` · `UNDISCLOSED_SCORE` · `UNKNOWN` | [3-min example](examples/scope.md) |
 | **About to add a cache/queue/layer** | [`simplify`](simplify/SKILL.md) | Unnecessary abstractions — or blindly deleting a step while cited docs are missing | `DELETE` · `BORING` · `RENT_PAID` · `STOP` · `UNKNOWN` | [3-min example](examples/simplify.md) |
 | **Ready to ship a major diff** | [`code-review`](code-review/SKILL.md) | Open-ended style-nit reviews that miss real bugs — fixed 7-item blocking-only rubric | `APPROVE` · `CHANGES_REQUIRED` · `CANNOT_REVIEW` | [3-min example](examples/code-review.md) |
-| **New model dropped / messy setup** | [`clean-your-room`](clean-your-room/SKILL.md) | Conflicting `CLAUDE.md` rules, broken symlinks, dead vendor skills, and outdated guardrails | `CONFLICTS_FOUND` · `NEEDS_PRUNING` · `CLEAN` · `UNKNOWN` | [3-min example](examples/clean-your-room.md) |
+| **New model dropped / messy setup** | [`clean-your-room`](clean-your-room/SKILL.md) | Conflicting `CLAUDE.md`/`AGENTS.md` sprawl, bloated `MEMORY.md`, stale allow-lists, broken symlinks, and dead skills | `CONFLICTS_FOUND` · `NEEDS_PRUNING` · `CLEAN` · `UNKNOWN` | [3-min example](examples/clean-your-room.md) |
 
 Read [Why The Kit](docs/WHY_THE_KIT.md) for the longer provenance and the real mistakes each skill came from.
 
@@ -190,6 +190,7 @@ Either way, [tell me what it changed](https://github.com/GauravAlbal/agent-skill
 
 ## Changelog
 
+- **`v1.2.2`** — Upgraded **`clean-your-room` (`1.1.0`)**: adds read-only audits of auto-loaded memory stores (`MEMORY.md`, Codex `memories/`, Antigravity `knowledge/`), nested `CLAUDE.md`/`AGENTS.md` sprawl with startup token estimates, permission/allow-list and Codex `[projects]` cruft, and strict tool-call skill-invocation counting in session logs.
 - **`v1.2.1`** — Agent Skills specification & compliance pass: normalized skill descriptions to third-person trigger phrasing, added table of contents to `verify/references/negative-result.md`, and synced anti-search-smuggling guard into `verify`.
 - **`v1.2.0`** — Added **`code-review` (`1.0.0`)**: fixed 7-item blocking-only diff rubric (`APPROVE` / `CHANGES_REQUIRED` / `CANNOT_REVIEW`) with concrete `file:line` failing cases and zero style or structure nits.
 - **`v1.1.0`** — Added **`clean-your-room` (`1.0.0`)**: bitter-lesson garbage collector for your coding-agent setup (read-only audit of instruction conflicts/cross-harness drift, broken symlinks & zero-use skill bloat, and local session-log friction mining).
