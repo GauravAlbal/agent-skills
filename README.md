@@ -51,21 +51,30 @@ done
 
 </details>
 
-<details>
-<summary><strong>Try one right now — zero install</strong></summary>
+## Try a skill
 
-Paste into any coding agent that can read URLs (replace `verify` with `done`, `ddx`, `scope`, or `simplify`):
+No install needed. Paste this into a coding agent that can read GitHub files and your workspace.
+
 ```text
-Use the verify skill from The Kit.
+Read https://github.com/GauravAlbal/agent-skills/blob/main/verify/SKILL.md
+Follow the skill in read-only mode. Tell me what you could verify,
+what evidence is missing and the cheapest way to check it.
 
-Read:
-https://github.com/GauravAlbal/agent-skills/tree/main/verify/SKILL.md
-
-What happened:
-<paste the claim, retry, green test, diff, or design you want judged>
+Claim and evidence to check:
+<paste the claim and point to the test, diff or other evidence>
 ```
 
-</details>
+Just upgraded your model? Try this instead.
+
+```text
+Read https://github.com/GauravAlbal/agent-skills/blob/main/clean-your-room/SKILL.md
+Start with this project's agent instructions and skills, read-only.
+Ask before inspecting anything outside this project or reading session
+history. Flag any checks you had to skip. Show the evidence for each
+proposed change. Make no edits.
+```
+
+For the other five, give your agent the relevant skill file and the task you want it to inspect. Use [`done`](done/SKILL.md) for unfinished work, [`ddx`](ddx/SKILL.md) for a failed run, [`scope`](scope/SKILL.md) for unexpected changes, [`simplify`](simplify/SKILL.md) for a proposed design or [`code-review`](code-review/SKILL.md) for a diff.
 
 ### Drop these 4 lines into `AGENTS.md` or `CLAUDE.md`
 
@@ -80,7 +89,7 @@ Skills are advisory checklists, not runtime hooks — drop these four trigger li
 
 ---
 
-## Seven commands for the moments agents slip (plus a garbage collector)
+## Seven commands for the moments agents slip
 
 | The moment you're in | Skill | What it stops you from shipping | Stable verdicts (`v1.x`) | Example |
 |---|---|---|---|---|
@@ -180,6 +189,8 @@ More related tools: [start here](https://github.com/GauravAlbal).
 It helped if the exit changed your next move: a `NOT_DONE` that caught a missing deliverable, an `INSTRUMENT` that saved a retry, or a `WRONG_METHOD` that stopped a mock from standing in for crash durability. If it only agreed and changed nothing you did, that is worth knowing too.
 
 Either way, [tell me what it changed](https://github.com/GauravAlbal/agent-skills/issues/new?template=skill-feedback.yml). A few lines are enough; submissions are public. To get notified of new releases, watch this repository (Watch → Custom → Releases).
+
+[Gaurav Albal](https://www.gauravalbal.com/) · [How much of the job did you still do?](https://www.gauravalbal.com/how-much-of-the-job-did-you-still-do/)
 
 ---
 
